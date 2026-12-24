@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Shiba Barista Latte Art Sprint - make.fun program/v1 entry. Draws one wordless 1024x1024 PNG to
+"""Shiba Barista Latte Art Sprint - make.fun program/v1 entry.
+Draws one wordless 1024x1024 PNG to
 /output/entry.png (or $MAKEFUN_OUTPUT_DIR/entry.png locally) with a pure
 stdlib rasteriser at 2x supersampling, downsampled for smooth edges.
 No network, and no text or lettering anywhere in the picture."""
